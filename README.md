@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**leonardodemurtas/leonardodemurtas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Leonardo, a Product Designer with 15 years of experience turning complex products and information into clear, usable experiences.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently exploring AI-agent UX and prototyping product ideas in code
+- 🧭 I focus on making complex information clear enough for people to decide and act
+- 🧩 I’ve built a design system used across seven product teams
+- 📱 I’ve shipped B2C mobile products across payments and connected mobility
+- 🌱 I’m learning how teams can use AI without giving up judgment, quality, or user trust
+- ✍️ I write about designing products for humans and AI agents
+- 🔒 Most of my current repositories are private because they contain client work, personal research, or active projects
+- 🌍 Based in Spain
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Find me elsewhere
+
+- [LinkedIn](https://linkedin.com/in/leonardodemurtas)
+- [Writing](https://lelines.substack.com)
+- [Email](mailto:demurtasleonardo@gmail.com)
